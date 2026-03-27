@@ -1,0 +1,16 @@
+Docker
+==============================================================================
+docker run -d --rm --name mongo -e MONGO_INITDB_ROOT_USERNAME=root -e MONGO_INITDB_ROOT_PASSWORD=toor -p 27017:27017 mongo
+
+docker run -d --rm --name mongo-express -e ME_CONFIG_MONGODB_ADMINUSERNAME=root -e ME_CONFIG_MONGODB_ADMINPASSWORD=toor -e ME_CONFIG_MONGODB_URL=mongodb://root:toor@172.17.0.2:27017/ -p 8081:8081 mongo-express
+
+---------------
+POR DEFECTO
+Usuario: admin
+Password: pass
+---------------
+
+Consultas
+==============================================================================
+
+1.- Crear base de datos con nombre modulo60
